@@ -1,0 +1,9 @@
+services:
+  ai-router:
+    build: .
+    ports:
+      - "8001:8001"
+    environment:
+      MOCK_MODELS: "true"
+      BERT_CONFIDENCE_THRESHOLD: "0.90"
+      DISPATCH_CAPACITY_SAFE_RATIO: "0.95"
